@@ -1,4 +1,4 @@
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'https://mansik-santulan-score-f3x5.onrender.com';
 
 // POST /predict and return the score; throws an Error with a readable message.
 async function predictScore(data) {
